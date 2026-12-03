@@ -8,6 +8,7 @@ Proyecto de las prácticas Docker Compose y despliegue. La aplicación personali
 - [`servidor-tienda/`](./servidor-tienda/): Compose de servidor basado en imágenes Docker Hub.
 - [`.github/workflows/docker-publish.yml`](./.github/workflows/docker-publish.yml): publicación automatizada de las imágenes.
 - [`Informe_Practicas_Docker_Semana4.docx`](./Informe_Practicas_Docker_Semana4.docx) y [`Informe_Practicas_Docker_Semana4.pdf`](./Informe_Practicas_Docker_Semana4.pdf): informes de entrega.
+- [`evidencias/`](./evidencias/): capturas reales de la tienda funcionando y de Adminer.
 
 ## Ejecución local
 
