@@ -1,0 +1,18 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f5f7f1; color: #29352a; }
+.contenedor { max-width: 760px; margin: 0 auto; padding: 36px 18px; }
+header { border-bottom: 3px solid #e6bb55; padding-bottom: 18px; }
+header h1 { color: #246b3d; margin: 0; font-size: clamp(2rem, 5vw, 3rem); }
+.sub { margin-top: 8px; color: #68756a; }
+section { margin-top: 28px; }
+h2 { color: #246b3d; }
+.descripcion { color: #68756a; }
+.estado { background: #e5f2e5; padding: 10px 14px; border-radius: 8px; }
+.error { background: #fdecea; color: #b03a2e; padding: 10px 14px; border-radius: 8px; }
+.lista { list-style: none; padding: 0; }
+.lista li { display: flex; justify-content: space-between; gap: 16px; background: #fff; padding: 14px 16px; border-radius: 8px; margin-bottom: 10px; box-shadow: 0 2px 8px #183a1c12; }
+form { display: flex; gap: 8px; flex-wrap: wrap; }
+input { flex: 1; min-width: 140px; padding: 10px; border: 1px solid #cbd4c8; border-radius: 6px; }
+button { background: #246b3d; color: #fff; border: 0; padding: 10px 18px; border-radius: 6px; font-weight: 600; cursor: pointer; }
+button:hover { background: #194f2d; }
+code { background: #fff; padding: 2px 6px; border-radius: 4px; }
